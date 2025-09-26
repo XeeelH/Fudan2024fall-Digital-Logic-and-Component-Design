@@ -1,0 +1,7 @@
+Running: xsim.dir/Debounce_Sim_behav/xsimk.exe -simmode gui -wdb Debounce_Sim_behav.wdb -simrunnum 0 -socket 22427
+Design successfully loaded
+Design Loading Memory Usage: 6328 KB (Peak: 6328 KB)
+Design Loading CPU Usage: 0 ms
+Simulation completed
+Simulation Memory Usage: 15112 KB (Peak: 15112 KB)
+Simulation CPU Usage: 1843 ms

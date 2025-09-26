@@ -1,0 +1,10 @@
+# compile verilog/system verilog design source files
+sv xil_defaultlib  \
+"../../../../ClockPulse.srcs/sources_1/new/ClockPulse.sv" \
+"../../../../ClockPulse.srcs/sim_1/new/ClockPulse_Sim.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

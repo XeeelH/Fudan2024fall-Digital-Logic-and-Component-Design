@@ -1,0 +1,9 @@
+0.6
+2019.2
+Nov  6 2019
+21:57:16
+C:/2023Sam/Vivado2022/Codes/Counter/Counter.sim/sim_1/behav/xsim/glbl.v,1573089660,verilog,,,,glbl,,,,,,,,
+C:/2023Sam/Vivado2022/Codes/Counter/Counter.srcs/sim_1/new/JohnsonCounter_Sim.sv,1701063898,systemVerilog,,,,JohnsonCounter_Sim,,,,,,,,
+C:/2023Sam/Vivado2022/Codes/Counter/Counter.srcs/sim_1/new/ringCounter_Sim.sv,1701063216,systemVerilog,,,,ringCounter_Sim,,,,,,,,
+C:/2023Sam/Vivado2022/Codes/Counter/Counter.srcs/sources_1/new/JohnsonCounter.sv,1701064184,systemVerilog,,C:/2023Sam/Vivado2022/Codes/Counter/Counter.srcs/sim_1/new/JohnsonCounter_Sim.sv,,JohnsonCounter,,,,,,,,
+C:/2023Sam/Vivado2022/Codes/Counter/Counter.srcs/sources_1/new/ringCounter.sv,1701063477,systemVerilog,,C:/2023Sam/Vivado2022/Codes/Counter/Counter.srcs/sim_1/new/ringCounter_Sim.sv,,ringCounter,,,,,,,,

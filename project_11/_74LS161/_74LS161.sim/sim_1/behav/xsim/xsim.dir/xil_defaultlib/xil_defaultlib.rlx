@@ -1,0 +1,11 @@
+0.6
+2019.2
+Nov  6 2019
+21:57:16
+C:/_SamData/Vivado2022/Codes/_74LS161/_74LS161.sim/sim_1/behav/xsim/glbl.v,1573089660,verilog,,,,glbl,,,,,,,,
+C:/_SamData/Vivado2022/Codes/_74LS161/_74LS161.srcs/sim_1/new/_74LS161set0_Sim.sv,1669428083,systemVerilog,,,,_74LS161set0_Sim,,,,,,,,
+C:/_SamData/Vivado2022/Codes/_74LS161/_74LS161.srcs/sim_1/new/_74LS163set0_Sim.sv,1669431099,systemVerilog,,,,_74LS163set0_Sim,,,,,,,,
+C:/_SamData/Vivado2022/Codes/_74LS161/_74LS161.srcs/sources_1/new/_74LS161.sv,1669430117,systemVerilog,,C:/_SamData/Vivado2022/Codes/_74LS161/_74LS161.srcs/sources_1/new/_74LS161set0.sv,,_74LS161,,,,,,,,
+C:/_SamData/Vivado2022/Codes/_74LS161/_74LS161.srcs/sources_1/new/_74LS161set0.sv,1669430540,systemVerilog,,C:/_SamData/Vivado2022/Codes/_74LS161/_74LS161.srcs/sim_1/new/_74LS161set0_Sim.sv,,_74LS161set0,,,,,,,,
+C:/_SamData/Vivado2022/Codes/_74LS161/_74LS161.srcs/sources_1/new/_74LS163.sv,1669430809,systemVerilog,,C:/_SamData/Vivado2022/Codes/_74LS161/_74LS161.srcs/sources_1/new/_74LS163set0.sv,,_74LS163,,,,,,,,
+C:/_SamData/Vivado2022/Codes/_74LS161/_74LS161.srcs/sources_1/new/_74LS163set0.sv,1669430891,systemVerilog,,C:/_SamData/Vivado2022/Codes/_74LS161/_74LS161.srcs/sim_1/new/_74LS163set0_Sim.sv,,_74LS163set0,,,,,,,,

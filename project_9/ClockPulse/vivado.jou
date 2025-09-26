@@ -1,0 +1,40 @@
+#-----------------------------------------------------------
+# Vivado v2019.2 (64-bit)
+# SW Build 2708876 on Wed Nov  6 21:40:23 MST 2019
+# IP Build 2700528 on Thu Nov  7 00:09:20 MST 2019
+# Start of session at: Sun Nov 13 09:35:16 2022
+# Process ID: 8760
+# Current directory: C:/_SamData/Vivado2022/Codes/ClockPulse
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent2176 C:\_SamData\Vivado2022\Codes\ClockPulse\ClockPulse.xpr
+# Log file: C:/_SamData/Vivado2022/Codes/ClockPulse/vivado.log
+# Journal file: C:/_SamData/Vivado2022/Codes/ClockPulse\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project C:/_SamData/Vivado2022/Codes/ClockPulse/ClockPulse.xpr
+update_compile_order -fileset sources_1
+launch_simulation
+source ClockPulse_Sim.tcl
+current_wave_config {Untitled 1}
+add_wave {{/ClockPulse_Sim/C1/delay1}} {{/ClockPulse_Sim/C1/delay2}} {{/ClockPulse_Sim/C1/delay3}} 
+restart
+run 10 us
+save_wave_config {C:/_SamData/Vivado2022/Codes/ClockPulse/ClockPulse_Sim_behav.wcfg}
+add_files -fileset sim_1 -norecurse C:/_SamData/Vivado2022/Codes/ClockPulse/ClockPulse_Sim_behav.wcfg
+set_property xsim.view C:/_SamData/Vivado2022/Codes/ClockPulse/ClockPulse_Sim_behav.wcfg [get_filesets sim_1]
+restart
+run 10 us
+export_ip_user_files -of_objects  [get_files C:/_SamData/Vivado2022/Codes/ClockPulse/ClockPulse_Sim_behav.wcfg] -no_script -reset -force -quiet
+remove_files  -fileset sim_1 C:/_SamData/Vivado2022/Codes/ClockPulse/ClockPulse_Sim_behav.wcfg
+close_sim
+launch_simulation
+source ClockPulse_Sim.tcl
+current_wave_config {Untitled 2}
+add_wave {{/ClockPulse_Sim/C1/delay1}} {{/ClockPulse_Sim/C1/delay2}} {{/ClockPulse_Sim/C1/delay3}} 
+restart
+run 10 us
+restart
+run 10 us
+save_wave_config {C:/_SamData/Vivado2022/Codes/ClockPulse/ClockPulse_Sim_behav1.wcfg}
+add_files -fileset sim_1 -norecurse C:/_SamData/Vivado2022/Codes/ClockPulse/ClockPulse_Sim_behav1.wcfg
+set_property xsim.view {C:/_SamData/Vivado2022/Codes/ClockPulse/ClockPulse_Sim_behav.wcfg C:/_SamData/Vivado2022/Codes/ClockPulse/ClockPulse_Sim_behav1.wcfg} [get_filesets sim_1]
+close_sim

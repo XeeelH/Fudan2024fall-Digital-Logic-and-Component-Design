@@ -1,0 +1,7 @@
+INFO: [VRFC 10-2263] Analyzing Verilog file "C:/_SamData/Vivado2022/Codes/Counter/Counter.sim/sim_1/synth/timing/xsim/Counter3a_Sim_time_synth.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module CouterTop
+INFO: [VRFC 10-311] analyzing module Flip
+INFO: [VRFC 10-311] analyzing module OneSecond
+INFO: [VRFC 10-311] analyzing module glbl
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "C:/_SamData/Vivado2022/Codes/Counter/Counter.srcs/sim_1/new/Counter3a_Sim.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Counter3a_Sim

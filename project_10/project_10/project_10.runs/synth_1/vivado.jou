@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2019.2 (64-bit)
+# SW Build 2708876 on Wed Nov  6 21:40:23 MST 2019
+# IP Build 2700528 on Thu Nov  7 00:09:20 MST 2019
+# Start of session at: Fri Nov  8 18:20:30 2024
+# Process ID: 4396
+# Current directory: D:/Desktop/Vivado_project/project_10/project_10/project_10.runs/synth_1
+# Command line: vivado.exe -log Heartbeat_Top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source Heartbeat_Top.tcl
+# Log file: D:/Desktop/Vivado_project/project_10/project_10/project_10.runs/synth_1/Heartbeat_Top.vds
+# Journal file: D:/Desktop/Vivado_project/project_10/project_10/project_10.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source Heartbeat_Top.tcl -notrace

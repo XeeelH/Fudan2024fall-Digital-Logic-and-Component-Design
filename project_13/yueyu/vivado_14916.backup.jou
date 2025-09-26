@@ -1,0 +1,14 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Sun Dec 17 00:02:50 2023
+# Process ID: 14916
+# Current directory: D:/Desktop/PrisonBreakGame
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent19624 D:\Desktop\PrisonBreakGame\PrisonBreakGame.xpr
+# Log file: D:/Desktop/PrisonBreakGame/vivado.log
+# Journal file: D:/Desktop/PrisonBreakGame\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project D:/Desktop/PrisonBreakGame/PrisonBreakGame.xpr
+update_compile_order -fileset sources_1

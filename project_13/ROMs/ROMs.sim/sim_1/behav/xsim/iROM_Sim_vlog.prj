@@ -1,0 +1,12 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"../../../../ROMs.srcs/sources_1/ip/iRom/sim/iRom.v" \
+
+sv xil_defaultlib  \
+"../../../../ROMs.srcs/sim_1/new/iROM_Sim.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

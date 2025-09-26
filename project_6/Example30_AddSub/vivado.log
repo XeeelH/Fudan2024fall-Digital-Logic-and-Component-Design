@@ -1,0 +1,25 @@
+#-----------------------------------------------------------
+# Vivado v2019.2 (64-bit)
+# SW Build 2708876 on Wed Nov  6 21:40:23 MST 2019
+# IP Build 2700528 on Thu Nov  7 00:09:20 MST 2019
+# Start of session at: Fri Oct 21 14:43:59 2022
+# Process ID: 11328
+# Current directory: C:/_SamData/Vivado2022/Codes/Example30_AddSub
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent2732 C:\_SamData\Vivado2022\Codes\Example30_AddSub\Example_AddSub.xpr
+# Log file: C:/_SamData/Vivado2022/Codes/Example30_AddSub/vivado.log
+# Journal file: C:/_SamData/Vivado2022/Codes/Example30_AddSub\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project C:/_SamData/Vivado2022/Codes/Example30_AddSub/Example_AddSub.xpr
+INFO: [Project 1-313] Project file moved from 'C:/Users/Sam/Documents/Vivado2015/Example30_AddSub' since last save.
+Scanning sources...
+Finished scanning sources
+CRITICAL WARNING: [Board 49-67] The board_part definition was not found for digilentinc.com:nexys4_ddr:part0:1.1. This can happen sometimes when you use custom board part. You can resolve this issue by setting 'board.repoPaths' parameter, pointing to the location of custom board files. Valid board_part values can be retrieved with the 'get_board_parts' Tcl command.
+INFO: [Project 1-230] Project 'Example_AddSub.xpr' upgraded for this version of Vivado.
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2019.2/data/ip'.
+open_project: Time (s): cpu = 00:00:13 ; elapsed = 00:00:08 . Memory (MB): peak = 832.820 ; gain = 187.461
+update_compile_order -fileset sources_1
+exit
+INFO: [Common 17-206] Exiting Vivado at Fri Oct 21 14:48:33 2022...

@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2019.2 (64-bit)
+# SW Build 2708876 on Wed Nov  6 21:40:23 MST 2019
+# IP Build 2700528 on Thu Nov  7 00:09:20 MST 2019
+# Start of session at: Thu Aug 11 12:39:29 2022
+# Process ID: 3388
+# Current directory: C:/Users/Administrator/Desktop/Leds/Leds.runs/impl_1
+# Command line: vivado.exe -log Leds.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source Leds.tcl -notrace
+# Log file: C:/Users/Administrator/Desktop/Leds/Leds.runs/impl_1/Leds.vdi
+# Journal file: C:/Users/Administrator/Desktop/Leds/Leds.runs/impl_1\vivado.jou
+#-----------------------------------------------------------
+source Leds.tcl -notrace

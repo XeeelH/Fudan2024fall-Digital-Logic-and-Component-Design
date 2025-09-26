@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2019.2.1 (64-bit)
+# SW Build 2729669 on Thu Dec  5 04:49:17 MST 2019
+# IP Build 2729494 on Thu Dec  5 07:38:25 MST 2019
+# Start of session at: Mon Jun  6 07:50:16 2022
+# Process ID: 15144
+# Current directory: C:/Users/Administrator/Desktop/Led/Led.runs/synth_1
+# Command line: vivado.exe -log led.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source led.tcl
+# Log file: C:/Users/Administrator/Desktop/Led/Led.runs/synth_1/led.vds
+# Journal file: C:/Users/Administrator/Desktop/Led/Led.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source led.tcl -notrace

@@ -1,0 +1,26 @@
+#-----------------------------------------------------------
+# Vivado v2019.2 (64-bit)
+# SW Build 2708876 on Wed Nov  6 21:40:23 MST 2019
+# IP Build 2700528 on Thu Nov  7 00:09:20 MST 2019
+# Start of session at: Sun Nov 13 09:31:15 2022
+# Process ID: 4028
+# Current directory: C:/_SamData/Vivado2022/Codes/Debounce
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent8536 C:\_SamData\Vivado2022\Codes\Debounce\Debounce.xpr
+# Log file: C:/_SamData/Vivado2022/Codes/Debounce/vivado.log
+# Journal file: C:/_SamData/Vivado2022/Codes/Debounce\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project C:/_SamData/Vivado2022/Codes/Debounce/Debounce.xpr
+update_compile_order -fileset sources_1
+launch_simulation
+source Debounce_Sim.tcl
+current_wave_config {Untitled 1}
+add_wave {{/Debounce_Sim/D1/delay1}} {{/Debounce_Sim/D1/delay2}} {{/Debounce_Sim/D1/delay3}} 
+restart
+run all
+restart
+run 10 us
+save_wave_config {C:/_SamData/Vivado2022/Codes/Debounce/Debounce_Sim_behav.wcfg}
+add_files -fileset sim_1 -norecurse C:/_SamData/Vivado2022/Codes/Debounce/Debounce_Sim_behav.wcfg
+set_property xsim.view {C:/_SamData/Vivado2022/Codes/Debounce/Debounce_Top_behav.wcfg C:/_SamData/Vivado2022/Codes/Debounce/Debounce_Sim_behav.wcfg} [get_filesets sim_1]
+close_sim

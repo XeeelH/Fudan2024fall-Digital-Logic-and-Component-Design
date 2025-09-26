@@ -1,0 +1,14 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Fri Oct 20 12:32:45 2023
+# Process ID: 11480
+# Current directory: D:/Desktop/数逻/实验5：格雷码转换器/hw5
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent5016 D:\Desktop\数逻\实验5：格雷码转换器\hw5\hw5.xpr
+# Log file: D:/Desktop/数逻/实验5：格雷码转换器/hw5/vivado.log
+# Journal file: D:/Desktop/数逻/实验5：格雷码转换器/hw5\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project D:/Desktop/数逻/实验5：格雷码转换器/hw5/hw5.xpr
+update_compile_order -fileset sources_1

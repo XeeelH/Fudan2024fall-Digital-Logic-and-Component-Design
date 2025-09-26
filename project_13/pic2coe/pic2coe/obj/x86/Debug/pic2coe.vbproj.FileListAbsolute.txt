@@ -1,0 +1,10 @@
+C:\Users\Lynn\documents\visual studio 2010\Projects\pic2coe\pic2coe\bin\Debug\pic2coe.exe
+C:\Users\Lynn\documents\visual studio 2010\Projects\pic2coe\pic2coe\bin\Debug\pic2coe.pdb
+C:\Users\Lynn\documents\visual studio 2010\Projects\pic2coe\pic2coe\bin\Debug\pic2coe.xml
+C:\Users\Lynn\documents\visual studio 2010\Projects\pic2coe\pic2coe\obj\x86\Debug\pic2coe.Form1.resources
+C:\Users\Lynn\documents\visual studio 2010\Projects\pic2coe\pic2coe\obj\x86\Debug\pic2coe.Resources.resources
+C:\Users\Lynn\documents\visual studio 2010\Projects\pic2coe\pic2coe\obj\x86\Debug\pic2coe.rgb.resources
+C:\Users\Lynn\documents\visual studio 2010\Projects\pic2coe\pic2coe\obj\x86\Debug\pic2coe.vbproj.GenerateResource.Cache
+C:\Users\Lynn\documents\visual studio 2010\Projects\pic2coe\pic2coe\obj\x86\Debug\pic2coe.exe
+C:\Users\Lynn\documents\visual studio 2010\Projects\pic2coe\pic2coe\obj\x86\Debug\pic2coe.xml
+C:\Users\Lynn\documents\visual studio 2010\Projects\pic2coe\pic2coe\obj\x86\Debug\pic2coe.pdb

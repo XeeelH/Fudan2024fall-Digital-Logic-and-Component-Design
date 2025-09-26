@@ -1,0 +1,11 @@
+# compile verilog/system verilog design source files
+sv xil_defaultlib  \
+"../../../../Counter.srcs/sources_1/new/Counter.sv" \
+"../../../../Counter.srcs/sources_1/new/OneSecond.sv" \
+"../../../../Counter.srcs/sources_1/new/CouterTop.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort

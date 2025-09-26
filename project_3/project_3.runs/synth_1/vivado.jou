@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2019.2 (64-bit)
+# SW Build 2708876 on Wed Nov  6 21:40:23 MST 2019
+# IP Build 2700528 on Thu Nov  7 00:09:20 MST 2019
+# Start of session at: Mon Sep 23 15:37:38 2024
+# Process ID: 2796
+# Current directory: D:/Desktop/Vivado_project/project_3/project_3.runs/synth_1
+# Command line: vivado.exe -log Leap1_Top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source Leap1_Top.tcl
+# Log file: D:/Desktop/Vivado_project/project_3/project_3.runs/synth_1/Leap1_Top.vds
+# Journal file: D:/Desktop/Vivado_project/project_3/project_3.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source Leap1_Top.tcl -notrace

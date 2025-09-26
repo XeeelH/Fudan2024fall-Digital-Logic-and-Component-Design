@@ -1,0 +1,22 @@
+#-----------------------------------------------------------
+# Vivado v2019.2 (64-bit)
+# SW Build 2708876 on Wed Nov  6 21:40:23 MST 2019
+# IP Build 2700528 on Thu Nov  7 00:09:20 MST 2019
+# Start of session at: Fri Oct 21 15:21:39 2022
+# Process ID: 6704
+# Current directory: C:/_SamData/Vivado2022/Codes/Example16_comp4
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent4532 C:\_SamData\Vivado2022\Codes\Example16_comp4\Example16_comp4.xpr
+# Log file: C:/_SamData/Vivado2022/Codes/Example16_comp4/vivado.log
+# Journal file: C:/_SamData/Vivado2022/Codes/Example16_comp4\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project C:/_SamData/Vivado2022/Codes/Example16_comp4/Example16_comp4.xpr
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2019.2/data/ip'.
+open_project: Time (s): cpu = 00:00:16 ; elapsed = 00:00:08 . Memory (MB): peak = 849.336 ; gain = 180.266
+update_compile_order -fileset sources_1
+exit
+INFO: [Common 17-206] Exiting Vivado at Fri Oct 21 15:26:43 2022...

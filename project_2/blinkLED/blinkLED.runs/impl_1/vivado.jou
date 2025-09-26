@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2019.2 (64-bit)
+# SW Build 2708876 on Wed Nov  6 21:40:23 MST 2019
+# IP Build 2700528 on Thu Nov  7 00:09:20 MST 2019
+# Start of session at: Wed Feb  2 15:41:58 2022
+# Process ID: 5844
+# Current directory: C:/_SamData/Vivado2022-/blinkLED/blinkLED.runs/impl_1
+# Command line: vivado.exe -log blinkLED.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source blinkLED.tcl -notrace
+# Log file: C:/_SamData/Vivado2022-/blinkLED/blinkLED.runs/impl_1/blinkLED.vdi
+# Journal file: C:/_SamData/Vivado2022-/blinkLED/blinkLED.runs/impl_1\vivado.jou
+#-----------------------------------------------------------
+source blinkLED.tcl -notrace

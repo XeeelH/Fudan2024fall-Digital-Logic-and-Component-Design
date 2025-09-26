@@ -1,0 +1,9 @@
+# compile verilog/system verilog design source files
+verilog xil_defaultlib  \
+"Counter3a_Sim_time_synth.v" \
+
+sv xil_defaultlib  \
+"../../../../../Counter.srcs/sim_1/new/Counter3a_Sim.sv" \
+
+# Do not sort compile order
+nosort

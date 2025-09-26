@@ -1,0 +1,21 @@
+#-----------------------------------------------------------
+# Vivado v2015.4.2 (64-bit)
+# SW Build 1494164 on Fri Feb 26 04:18:56 MST 2016
+# IP Build 1491208 on Wed Feb 24 03:25:39 MST 2016
+# Start of session at: Tue Apr 18 10:54:05 2017
+# Process ID: 1900
+# Current directory: C:/Users/Sam/Documents/Vivado2015/Keyboard
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent5148 C:\Users\Sam\Documents\Vivado2015\Keyboard\Keyboard.xpr
+# Log file: C:/Users/Sam/Documents/Vivado2015/Keyboard/vivado.log
+# Journal file: C:/Users/Sam/Documents/Vivado2015/Keyboard\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project C:/Users/Sam/Documents/Vivado2015/Keyboard/Keyboard.xpr
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Xilinx/Vivado/2015.4/data/ip'.
+open_project: Time (s): cpu = 00:00:22 ; elapsed = 00:00:23 . Memory (MB): peak = 700.688 ; gain = 128.113
+exit
+INFO: [Common 17-206] Exiting Vivado at Tue Apr 18 12:35:22 2017...

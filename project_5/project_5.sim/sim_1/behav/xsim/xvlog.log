@@ -1,0 +1,6 @@
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Desktop/Vivado_project/project_5/project_5.srcs/sim_1/new/B2G.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module B2G
+INFO: [VRFC 10-2263] Analyzing SystemVerilog file "D:/Desktop/Vivado_project/project_5/project_5.srcs/sim_1/new/simulation.sv" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module Graycode_translator_2_Sim
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/Desktop/Vivado_project/project_5/project_5.sim/sim_1/behav/xsim/glbl.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module glbl

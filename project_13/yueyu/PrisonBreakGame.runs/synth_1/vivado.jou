@@ -1,0 +1,12 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Sun Dec 17 22:32:13 2023
+# Process ID: 35044
+# Current directory: D:/Desktop/PrisonBreakGame/PrisonBreakGame.runs/synth_1
+# Command line: vivado.exe -log music_Top.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source music_Top.tcl
+# Log file: D:/Desktop/PrisonBreakGame/PrisonBreakGame.runs/synth_1/music_Top.vds
+# Journal file: D:/Desktop/PrisonBreakGame/PrisonBreakGame.runs/synth_1\vivado.jou
+#-----------------------------------------------------------
+source music_Top.tcl -notrace

@@ -1,0 +1,23 @@
+#-----------------------------------------------------------
+# Vivado v2020.2 (64-bit)
+# SW Build 3064766 on Wed Nov 18 09:12:45 MST 2020
+# IP Build 3064653 on Wed Nov 18 14:17:31 MST 2020
+# Start of session at: Fri Oct 20 12:32:45 2023
+# Process ID: 11480
+# Current directory: D:/Desktop/数逻/实验5：格雷码转换器/hw5
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent5016 D:\Desktop\数逻\实验5：格雷码转换器\hw5\hw5.xpr
+# Log file: D:/Desktop/数逻/实验5：格雷码转换器/hw5/vivado.log
+# Journal file: D:/Desktop/数逻/实验5：格雷码转换器/hw5\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project D:/Desktop/数逻/实验5：格雷码转换器/hw5/hw5.xpr
+INFO: [Project 1-313] Project file moved from 'D:/Desktop/hw5' since last save.
+WARNING: [filemgmt 56-2] Default IP Output Path : Could not find the directory 'D:/Desktop/数逻/实验5：格雷码转换器/hw5/hw5.gen/sources_1', nor could it be found using path 'D:/Desktop/hw5/hw5.gen/sources_1'.
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'D:/Xilinx/Vivado/2020.2/data/ip'.
+update_compile_order -fileset sources_1
+exit
+INFO: [Common 17-206] Exiting Vivado at Fri Oct 20 23:19:24 2023...

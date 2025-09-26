@@ -1,0 +1,70 @@
+#-----------------------------------------------------------
+# Vivado v2019.2 (64-bit)
+# SW Build 2708876 on Wed Nov  6 21:40:23 MST 2019
+# IP Build 2700528 on Thu Nov  7 00:09:20 MST 2019
+# Start of session at: Mon Nov 27 13:18:25 2023
+# Process ID: 15920
+# Current directory: C:/2023Sam/Vivado2022/Codes/Counter
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent17360 C:\2023Sam\Vivado2022\Codes\Counter\Counter.xpr
+# Log file: C:/2023Sam/Vivado2022/Codes/Counter/vivado.log
+# Journal file: C:/2023Sam/Vivado2022/Codes/Counter\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project C:/2023Sam/Vivado2022/Codes/Counter/Counter.xpr
+update_compile_order -fileset sources_1
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top ringCounter_Sim [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sim_1
+launch_simulation
+source ringCounter_Sim.tcl
+restart
+run all
+restart
+run all
+restart
+run 300 ns
+close_sim
+launch_simulation
+source ringCounter_Sim.tcl
+restart
+run all
+close_sim
+launch_simulation
+source ringCounter_Sim.tcl
+close_sim
+launch_simulation
+source ringCounter_Sim.tcl
+run 90 ns
+restart
+run 90 ns
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top JohnsonCounter_Sim [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sim_1
+launch_simulation
+launch_simulation
+restart
+launch_simulation
+launch_simulation
+relaunch_sim
+restart
+add_bp {C:/2023Sam/Vivado2022/Codes/Counter/Counter.srcs/sim_1/new/ringCounter_Sim.sv} 10
+remove_bps -file {C:/2023Sam/Vivado2022/Codes/Counter/Counter.srcs/sim_1/new/ringCounter_Sim.sv} -line 10
+launch_simulation
+close_sim
+close_project
+open_project C:/2023Sam/Vivado2022/Codes/Counter/Counter.xpr
+update_compile_order -fileset sources_1
+launch_simulation
+source JohnsonCounter_Sim.tcl
+close_sim
+launch_simulation
+source JohnsonCounter_Sim.tcl
+close_sim

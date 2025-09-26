@@ -1,0 +1,11 @@
+# compile verilog/system verilog design source files
+sv xil_defaultlib  \
+"../../../../WaterLED.srcs/sources_1/new/Clk3Hz.sv" \
+"../../../../WaterLED.srcs/sources_1/new/WaterLED.sv" \
+"../../../../WaterLED.srcs/sources_1/new/WaterLED_Top.sv" \
+
+# compile glbl module
+verilog xil_defaultlib "glbl.v"
+
+# Do not sort compile order
+nosort
